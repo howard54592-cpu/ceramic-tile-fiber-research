@@ -231,7 +231,64 @@
 - `10.18698/0236-3941-2019-5-4-21`（2019）—— 液体火箭发动机**燃烧产物射流中碳烧蚀计算方法**
 - `10.1016/j.compscitech.2018.04.038`（2018）—— **碳–聚乙炔硅（poly(silacetylene)）2.5D 编织**复合材料（**VARTM** 工艺）：刚性苯基引入 → **热解气态挥发物减少 + SiC 残渣减少** → 烧蚀抗性显著提升
 
-### 10. 年代纵深（本场首次成建制地捞回 1979–2009 年 AIAA 会议卷）
+### 10. 测量学与 NDE 轴（本场补齐 5 条含关键量化数据的条目）
+
+> ⭐⭐⭐⭐ **本场通过 OA-by-DOI 端点补齐 5 条摘要**（v1.259 铁律：摘要只认 by-DOI），补齐后
+> **终选摘要覆盖率从 51/71 提升到 56/71（78.9 %）**，且补齐的 5 条全部是高价值方法学条目。
+
+- ⭐⭐⭐⭐ **`10.2514/6.2014-1152`（AIAA）—— 萘 PLIF 烧蚀产物可视化（Orion MPCV 用）**
+  《Development of naphthalene PLIF for visualizing ablation products from a space capsule heat shield》
+  - **问题**：高温烧蚀在实验室中难以复现且昂贵
+  - **解法**：用**低温升华萘（Naphthalene）**的**平面激光诱导荧光（PLIF）** 在高超声速流中可视化**烧蚀产物输运**
+  - **核心方法学判断**：「低温升华创造了一个**受限物理问题**，可用于探索烧蚀产物在高超声速流场中的输运」
+  - 对象：**Orion 多用途乘员飞行器（MPCV）** 烧蚀热盾 + 缩比胶囊再入模型
+  - ⭐⭐⭐⭐⭐ **可推广命题 —— 「用低温升华模拟剂替代高温烧蚀，是把『不可复现的实验』变成『可复现的实验』的通用策略」**
+    → 代价是物理不完全等价 → **验收条款新增：任何替代模拟试验必须声明其「受限物理」的等价性边界。**
+
+- ⭐⭐⭐⭐ **`10.1117/12.213534`（*Smart Structures*）—— 航天飞机 TPS 剪切散斑 NDE 定量检测**
+  《Shearographic nondestructive evaluation of Space Shuttle thermal protection systems》
+  - 对象：**外贮箱（ET）喷涂泡沫隔热（SOFI）** + **固体助推器（SRB）喷涂烧蚀材料（MSA-2，环氧-软木）**
+  - **失效机理**：「SOFI 或 MSA-2 **脱粘**会损伤轨道器『腹部』瓦片，并把 ET/SRB **暴露于热载荷**」
+  - ⭐⭐⭐⭐ **定量检出能力（本库首次收录散斑 NDE 的检出限）**：
+    | 项目 | 数值 |
+    |---|---|
+    | 检出空洞尺寸 | **0.375 inch** |
+    | 探测厚度 | **1.75 inch** 泡沫 |
+    | 所需压降 | **< 0.4 psi** |
+  - **损伤归因**：「估计轨道器『腹部』**90 % 的瓦片 TPS 损伤**源于脱粘」
+  - ⭐⭐⭐⭐⭐ **可推广命题 —— 「TPS 的失效链是『脱粘 → 暴露 → 热载荷』，而脱粘可被低应力级无损检测发现」**
+    → **0.4 psi 的压降即可检出 1.75 in 泡沫中的 0.375 in 空洞** → 脱粘检测可做成**例行地面检查**，不必等在役失效
+    → **验收条款新增：TPS 装配/发射前检查项必须包含「脱粘检测」（方法 + 检出限 + 覆盖率）。**
+
+- ⭐⭐⭐⭐ **`10.2514/1.49993`（*J. Spacecraft and Rockets*）—— 航天飞机驻点微裂纹生长模拟（RCC 损伤评估模型）**
+  《Simulation of the Stagnation Region Microcrack Growth During Space Shuttle Reentry》
+  - 模型：**增强碳-碳（RCC）损伤评估模型**应用于**球形驻点**的**微流星体裂纹**
+  - **验证链**：模型已由 **Titov et al. 2009/2010**（*J. Thermophysics and Heat Transfer*）的**电弧风洞试验**验证
+  - 模拟对象：**富氧高能原子氧流**下的**微孔壁材料响应**
+  - ⭐⭐⭐⭐ **可推广命题 —— 「RCC 损伤模型的验证链可跨机构复用」**：同一模型被电弧风洞数据验证后再用于轨道级轨迹 → **模型可信度可继承**
+    → **验收条款新增：损伤评估模型必须标注其验证数据来源（设施类型 + 试验条件量级）。**
+
+- ⭐⭐⭐ **`10.1360/n092014-00475` —— 环月返回再入飞船热控系统（中国，含「三级热控层级」）**
+  《Design and implementation of circumlunar return and reentry spacecraft thermal control system》
+  - **三个工况的热控矛盾（本库首次收录该三段式表述）**：
+    | 工况 | 热控需求 |
+    |---|---|
+    | **在轨工作模式** | 需排走**大量热载** |
+    | **存储模式** | 热载小 → 需**额外加热** |
+    | **再入模式** | 需**隔热** |
+  - **核心技术路线**：**基于「柔性自适应热开关」的新型热控层级系统** + **异构环路热管（LHP）** 柔性高效热控系统
+  - ⭐⭐⭐⭐⭐ **可推广命题 —— 「再入飞船热控的三段矛盾（工作/存储/再入）必须用「层级 + 自适应热开关」而非单点方案解决」**
+    → 与本库 v1.245「TPS 与 MLI 在 RLV 机体层面合并为一体化热结构」互补：那条讲**结构合并**，这条讲**控制层级**
+    → **验收条款新增：再入/返回类任务的热控评审必须逐工况列出（工作/存储/再入/分离后）的热流方向与量级。**
+
+- ⭐⭐⭐ **`10.2514/6.2005-5916`（AIAA）—— 无热盾解体再入的碎片落区模型**
+  《Reentry Debris Envelope Model For A Disintegrating, Deorbiting Spacecraft Without Heat Shields》
+  - 建模：按**材料特性与质量**判定存活 → 轨迹投影 → 叠加到地表
+  - 不确定度分析：**时间 / 速度 / 高空风 / 动态自旋** → 碎片足迹尺寸
+  - **断裂时序**：基于**结构失效**与**气动加热**给出独特解体序列
+  - ⭐⭐⭐⭐ **可推广命题 —— 「再入解体模型是 TPS 的『反向设计约束』」**：无热盾解体落区 = 有热盾设计裕度的间接指标
+
+### 11. 年代纵深（本场首次成建制地捞回 1979–2009 年 AIAA 会议卷）
 
 > ⭐⭐⭐⭐ **本场通过 S2 短查询捞回一批「1979–2009 年 AIAA 会议论文 / NASA 报告」的老条目**（多数无 DOI，仅题录）：
 > `Entry Heating and Thermal Protection: technical papers from the AIAA 17th Aerospace Sciences Meeting, January 1979, and the AIAA 14th Thermophysics Conference, June 1979`（**AIAA 1979 会议论文集**）· `ABLATIVE COMPOSITES FOR SUPERORBITAL GLIDE RE-ENTRY` · `Metal-wool heat shields for space shuttle`（**金属绒热盾**）· `Evaluation of dispersion strengthened nickel-base alloy heat shields for space shuttle application`（**弥散强化镍基合金热盾**）· `Raman spectra of adsorbed layers on space shuttle and AOTV thermal protection system surface` · `Spectroscopic determination of plasma parameters in front of heat shield materials for reusable spacecrafts under re-entry conditions` · `Study of Simulated Reentry Ablation in Superorbital Flows` · `Development of naphthalene PLIF for visualizing ablation products from a space capsule heat shield`（**萘 PLIF 烧蚀产物可视化**）· `Phase change paint tests to investigate effects of TPS tiles on heating rates of the Rockwell space shuttle orbiter (test OH4C, model 21-0)` · `Shearographic evaluation of Space Shuttle thermal protection systems`（**剪切散斑 NDE**）· `Gassing processes during space simulation and thermal vacuum testing of spacecraft`（**放气过程**）
@@ -326,4 +383,4 @@
 
 ---
 
-*编译：AeroFlux · v1.260 · 语料 993 源 / 13,941,642 B / 零降级 · 候选 11,790 · kept 3,086 · never 1,492 · A 桶 115 / B 桶 36 · 终选 71 · 七重自检全过*
+*编译：AeroFlux · v1.260 · 语料 993 源 / 13,941,642 B / 零降级 · 候选 11,790 · kept 3,086 · never 1,492 · A 桶 115 / B 桶 36 · 终选 71（摘要覆盖 56/71 = 78.9 %）· 七重自检全过*
